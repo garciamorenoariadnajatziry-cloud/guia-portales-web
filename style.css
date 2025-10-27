@@ -1,0 +1,111 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f3f7;
+  margin: 0;
+  padding: 0;
+  color: #0b0101;
+}
+
+header {
+  background: rgb(38, 1, 35);
+  color: rgb(254, 254, 254);
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 5px solid #931bb8;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: rgb(38, 1, 35);
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #ebeef3;
+  border-bottom: 2px solid #010c18;
+  padding-bottom: 0.3rem;
+  margin-top: 1.5rem;
+}
+
+.pregunta {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 6px;
+  background: #f0f3f9;
+}
+
+.pregunta.correcta {
+  border-left: 6px solid #00b347;
+  background: #e7f9ec;
+}
+
+.pregunta.incorrecta {
+  border-left: 6px solid #ff4d4d;
+  background: #ffeaea;
+}
+
+/* 🔴 Nueva clase para preguntas sin contestar */
+.pregunta.sin-contestar {
+  border-left: 6px solid #ff0000;
+  background: #ffe5e5;
+}
+
+label {
+  display: block;
+  margin: 0.3rem 0;
+  cursor: pointer;
+}
+
+.botones {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+button {
+  background-color: #5e0288;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin: 0 0.5rem;
+}
+
+button:hover {
+  background-color: #8b2fc2;
+}
+
+/* 🟡 Estilo para el mensaje de advertencia */
+#mensaje {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: red;
+  display: none;
+}
+
+#mensaje.oculto {
+  display: none;
+}
+
+#mensaje:not(.oculto) {
+  display: block;
+}
+
+footer {
+  text-align: center;
+  background: #e2e7ef;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #0a0707;
+}
